@@ -1,0 +1,4 @@
+# Rodar a cada 15 minutos. O próprio script decide o próximo passo do dia
+# (gerar Typebot -> esperar resposta -> gerar confirmação -> aplicar), então é seguro repetir.
+# Ajuste o caminho do projeto e do python (de preferência o do .venv).
+*/15 * * * * cd /opt/typebot-termos-google-ads && .venv/bin/python -m termos tick >> /var/log/termos-google-ads.log 2>&1

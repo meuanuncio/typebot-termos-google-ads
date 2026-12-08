@@ -1,0 +1,9 @@
+{
+  "*": [
+    {"padrao": "oratoria|falar em publico|apresentacao", "grupo": "Nome do grupo de anúncios sugerido"},
+    {"padrao": "\\bgratis\\b|\\bgratuito\\b", "grupo": "Nome de outro grupo"}
+  ],
+  "1234567890": [
+    {"padrao": "regra especifica desta conta", "grupo": "Grupo X"}
+  ]
+}

@@ -1,0 +1,19 @@
+# segredos e dados reais: nunca versionar
+.env
+.env.*
+!.env.example
+contas.json
+regras_grupo.json
+estado/
+*.jsonl
+credentials*.json
+token*.json
+*service-account*.json
+google-ads.yaml
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
